@@ -35,7 +35,7 @@ Template of the issue shall address (in reference to MS file issue):
 # Versioning:
 For new releases of the NB Reference arhcitecture the following scheme will be used:
 
-New versions will be released periodically (e.g. quarterly) fixing several issues, improvements and bugs at once, i.e. not every issue resolution will trigger new version release.
+New versions will be released on purpose (e.g. new results from harmonisation procedure) fixing several issues, improvements and bugs at once, i.e. not every issue resolution will trigger new version release.
 The versioning scheme will follow semantic versioning ([Semantic Versioning)](https://semver.org/)
 * Given a version number MAJOR.MINOR.PATCH, increment the:
 * MAJOR version when you make incompatible API changes
